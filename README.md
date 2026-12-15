@@ -1,6 +1,8 @@
 # 🏥 병원 예약 및 진료 관리 시스템
 
 > 대학병원의 진료 예약부터 수납까지 전 과정을 하나의 데이터베이스로 관리하는 웹 애플리케이션
+> 한성대학교 데이터베이스설계 5인 팀 프로젝트 (2026-2학기)
+> 담당: 팀장 · DB 스키마 설계 · 진료/처방/검사 도메인 · 관리자 약품·검사항목 관리
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-24.x-339933?style=flat-square&logo=node.js&logoColor=white">
